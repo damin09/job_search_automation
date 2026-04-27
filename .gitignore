@@ -1,0 +1,9 @@
+.env
+credentials.json
+token.json
+scraper.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
